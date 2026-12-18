@@ -15,7 +15,7 @@ Me distingo por mi compromiso con la excelencia técnica, la claridad en la reso
 
 -   🚀 Escribeme: WhatsApp | [+573171397108](https://api.whatsapp.com/send?phone=573171397108)
 -   📫 Escribeme: rasoftdev@gmail.com
--   🌐 Sitio web: [ricardoalvarez.co](https://ricardoalvarez.co)
+-   🌐 Sitio web: [me.ricardoalvarez.co](https://mericardoalvarez.co)
 
 ### 🚀 Sígueme
 
